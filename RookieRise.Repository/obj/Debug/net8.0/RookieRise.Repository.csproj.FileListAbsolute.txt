@@ -1,0 +1,17 @@
+D:\api\RookieRise\RookieRise.Repository\bin\Debug\net8.0\RookieRise.Repository.deps.json
+D:\api\RookieRise\RookieRise.Repository\bin\Debug\net8.0\RookieRise.Repository.runtimeconfig.json
+D:\api\RookieRise\RookieRise.Repository\bin\Debug\net8.0\RookieRise.Repository.dll
+D:\api\RookieRise\RookieRise.Repository\bin\Debug\net8.0\RookieRise.Repository.pdb
+D:\api\RookieRise\RookieRise.Repository\bin\Debug\net8.0\RookieRise.Data.dll
+D:\api\RookieRise\RookieRise.Repository\bin\Debug\net8.0\RookieRise.Data.pdb
+D:\api\RookieRise\RookieRise.Repository\obj\Debug\net8.0\RookieRise.Repository.csproj.AssemblyReference.cache
+D:\api\RookieRise\RookieRise.Repository\obj\Debug\net8.0\RookieRise.Repository.GeneratedMSBuildEditorConfig.editorconfig
+D:\api\RookieRise\RookieRise.Repository\obj\Debug\net8.0\RookieRise.Repository.AssemblyInfoInputs.cache
+D:\api\RookieRise\RookieRise.Repository\obj\Debug\net8.0\RookieRise.Repository.AssemblyInfo.cs
+D:\api\RookieRise\RookieRise.Repository\obj\Debug\net8.0\RookieRise.Repository.csproj.CoreCompileInputs.cache
+D:\api\RookieRise\RookieRise.Repository\obj\Debug\net8.0\RookieRi.B72BE19E.Up2Date
+D:\api\RookieRise\RookieRise.Repository\obj\Debug\net8.0\RookieRise.Repository.dll
+D:\api\RookieRise\RookieRise.Repository\obj\Debug\net8.0\refint\RookieRise.Repository.dll
+D:\api\RookieRise\RookieRise.Repository\obj\Debug\net8.0\RookieRise.Repository.pdb
+D:\api\RookieRise\RookieRise.Repository\obj\Debug\net8.0\RookieRise.Repository.genruntimeconfig.cache
+D:\api\RookieRise\RookieRise.Repository\obj\Debug\net8.0\ref\RookieRise.Repository.dll

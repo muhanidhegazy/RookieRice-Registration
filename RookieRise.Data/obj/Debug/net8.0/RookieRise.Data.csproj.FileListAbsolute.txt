@@ -1,0 +1,14 @@
+D:\api\RookieRise\RookieRise.Data\bin\Debug\net8.0\RookieRise.Data.deps.json
+D:\api\RookieRise\RookieRise.Data\bin\Debug\net8.0\RookieRise.Data.runtimeconfig.json
+D:\api\RookieRise\RookieRise.Data\bin\Debug\net8.0\RookieRise.Data.dll
+D:\api\RookieRise\RookieRise.Data\bin\Debug\net8.0\RookieRise.Data.pdb
+D:\api\RookieRise\RookieRise.Data\obj\Debug\net8.0\RookieRise.Data.csproj.AssemblyReference.cache
+D:\api\RookieRise\RookieRise.Data\obj\Debug\net8.0\RookieRise.Data.GeneratedMSBuildEditorConfig.editorconfig
+D:\api\RookieRise\RookieRise.Data\obj\Debug\net8.0\RookieRise.Data.AssemblyInfoInputs.cache
+D:\api\RookieRise\RookieRise.Data\obj\Debug\net8.0\RookieRise.Data.AssemblyInfo.cs
+D:\api\RookieRise\RookieRise.Data\obj\Debug\net8.0\RookieRise.Data.csproj.CoreCompileInputs.cache
+D:\api\RookieRise\RookieRise.Data\obj\Debug\net8.0\RookieRise.Data.dll
+D:\api\RookieRise\RookieRise.Data\obj\Debug\net8.0\refint\RookieRise.Data.dll
+D:\api\RookieRise\RookieRise.Data\obj\Debug\net8.0\RookieRise.Data.pdb
+D:\api\RookieRise\RookieRise.Data\obj\Debug\net8.0\RookieRise.Data.genruntimeconfig.cache
+D:\api\RookieRise\RookieRise.Data\obj\Debug\net8.0\ref\RookieRise.Data.dll

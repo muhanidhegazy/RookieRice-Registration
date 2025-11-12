@@ -1,0 +1,6 @@
+@RookieRise.API_HostAddress = http://localhost:5170
+
+GET {{RookieRise.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

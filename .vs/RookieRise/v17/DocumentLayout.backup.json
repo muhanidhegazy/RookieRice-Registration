@@ -1,0 +1,374 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\api\\RookieRise\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D42BF0E6-8027-4A11-871B-FD0F3430587A}|RookieRise.API\\RookieRise.API.csproj|d:\\api\\rookierise\\rookierise.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D42BF0E6-8027-4A11-871B-FD0F3430587A}|RookieRise.API\\RookieRise.API.csproj|solutionrelative:rookierise.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16EDF20D-CC41-4227-A975-0D6D8D6E51DA}|RookieRise.Service\\RookieRise.Service.csproj|d:\\api\\rookierise\\rookierise.service\\adminservice\\adminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16EDF20D-CC41-4227-A975-0D6D8D6E51DA}|RookieRise.Service\\RookieRise.Service.csproj|solutionrelative:rookierise.service\\adminservice\\adminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D42BF0E6-8027-4A11-871B-FD0F3430587A}|RookieRise.API\\RookieRise.API.csproj|d:\\api\\rookierise\\rookierise.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D42BF0E6-8027-4A11-871B-FD0F3430587A}|RookieRise.API\\RookieRise.API.csproj|solutionrelative:rookierise.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37BA9398-5103-4045-BC7E-A090EEDA86B6}|RookieRise.Data\\RookieRise.Data.csproj|d:\\api\\rookierise\\rookierise.data\\context\\rookierisedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37BA9398-5103-4045-BC7E-A090EEDA86B6}|RookieRise.Data\\RookieRise.Data.csproj|solutionrelative:rookierise.data\\context\\rookierisedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16EDF20D-CC41-4227-A975-0D6D8D6E51DA}|RookieRise.Service\\RookieRise.Service.csproj|d:\\api\\rookierise\\rookierise.service\\adminservice\\iadminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16EDF20D-CC41-4227-A975-0D6D8D6E51DA}|RookieRise.Service\\RookieRise.Service.csproj|solutionrelative:rookierise.service\\adminservice\\iadminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97373E6A-54A8-4F11-8E0A-A45B6CE2711E}|RookieRise.Repository\\RookieRise.Repository.csproj|d:\\api\\rookierise\\rookierise.repository\\adminrepository\\adminrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97373E6A-54A8-4F11-8E0A-A45B6CE2711E}|RookieRise.Repository\\RookieRise.Repository.csproj|solutionrelative:rookierise.repository\\adminrepository\\adminrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97373E6A-54A8-4F11-8E0A-A45B6CE2711E}|RookieRise.Repository\\RookieRise.Repository.csproj|d:\\api\\rookierise\\rookierise.repository\\campanyrepository\\campanyrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97373E6A-54A8-4F11-8E0A-A45B6CE2711E}|RookieRise.Repository\\RookieRise.Repository.csproj|solutionrelative:rookierise.repository\\campanyrepository\\campanyrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37BA9398-5103-4045-BC7E-A090EEDA86B6}|RookieRise.Data\\RookieRise.Data.csproj|d:\\api\\rookierise\\rookierise.data\\entities\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37BA9398-5103-4045-BC7E-A090EEDA86B6}|RookieRise.Data\\RookieRise.Data.csproj|solutionrelative:rookierise.data\\entities\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97373E6A-54A8-4F11-8E0A-A45B6CE2711E}|RookieRise.Repository\\RookieRise.Repository.csproj|d:\\api\\rookierise\\rookierise.repository\\adminrepository\\iadminrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97373E6A-54A8-4F11-8E0A-A45B6CE2711E}|RookieRise.Repository\\RookieRise.Repository.csproj|solutionrelative:rookierise.repository\\adminrepository\\iadminrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97373E6A-54A8-4F11-8E0A-A45B6CE2711E}|RookieRise.Repository\\RookieRise.Repository.csproj|d:\\api\\rookierise\\rookierise.repository\\rookierise.repository.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{97373E6A-54A8-4F11-8E0A-A45B6CE2711E}|RookieRise.Repository\\RookieRise.Repository.csproj|solutionrelative:rookierise.repository\\rookierise.repository.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97373E6A-54A8-4F11-8E0A-A45B6CE2711E}|RookieRise.Repository\\RookieRise.Repository.csproj|d:\\api\\rookierise\\rookierise.repository\\campanyrepository\\icampanyrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97373E6A-54A8-4F11-8E0A-A45B6CE2711E}|RookieRise.Repository\\RookieRise.Repository.csproj|solutionrelative:rookierise.repository\\campanyrepository\\icampanyrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16EDF20D-CC41-4227-A975-0D6D8D6E51DA}|RookieRise.Service\\RookieRise.Service.csproj|d:\\api\\rookierise\\rookierise.service\\campanyservices\\campanyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16EDF20D-CC41-4227-A975-0D6D8D6E51DA}|RookieRise.Service\\RookieRise.Service.csproj|solutionrelative:rookierise.service\\campanyservices\\campanyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37BA9398-5103-4045-BC7E-A090EEDA86B6}|RookieRise.Data\\RookieRise.Data.csproj|d:\\api\\rookierise\\rookierise.data\\entities\\campany.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37BA9398-5103-4045-BC7E-A090EEDA86B6}|RookieRise.Data\\RookieRise.Data.csproj|solutionrelative:rookierise.data\\entities\\campany.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D42BF0E6-8027-4A11-871B-FD0F3430587A}|RookieRise.API\\RookieRise.API.csproj|d:\\api\\rookierise\\rookierise.api\\controllers\\campanycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D42BF0E6-8027-4A11-871B-FD0F3430587A}|RookieRise.API\\RookieRise.API.csproj|solutionrelative:rookierise.api\\controllers\\campanycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16EDF20D-CC41-4227-A975-0D6D8D6E51DA}|RookieRise.Service\\RookieRise.Service.csproj|d:\\api\\rookierise\\rookierise.service\\response\\generalresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16EDF20D-CC41-4227-A975-0D6D8D6E51DA}|RookieRise.Service\\RookieRise.Service.csproj|solutionrelative:rookierise.service\\response\\generalresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97373E6A-54A8-4F11-8E0A-A45B6CE2711E}|RookieRise.Repository\\RookieRise.Repository.csproj|d:\\api\\rookierise\\rookierise.repository\\otprepository\\otprepository..cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97373E6A-54A8-4F11-8E0A-A45B6CE2711E}|RookieRise.Repository\\RookieRise.Repository.csproj|solutionrelative:rookierise.repository\\otprepository\\otprepository..cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16EDF20D-CC41-4227-A975-0D6D8D6E51DA}|RookieRise.Service\\RookieRise.Service.csproj|d:\\api\\rookierise\\rookierise.service\\rookierise.service.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{16EDF20D-CC41-4227-A975-0D6D8D6E51DA}|RookieRise.Service\\RookieRise.Service.csproj|solutionrelative:rookierise.service\\rookierise.service.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16EDF20D-CC41-4227-A975-0D6D8D6E51DA}|RookieRise.Service\\RookieRise.Service.csproj|d:\\api\\rookierise\\rookierise.service\\campanyservices\\icampanyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16EDF20D-CC41-4227-A975-0D6D8D6E51DA}|RookieRise.Service\\RookieRise.Service.csproj|solutionrelative:rookierise.service\\campanyservices\\icampanyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16EDF20D-CC41-4227-A975-0D6D8D6E51DA}|RookieRise.Service\\RookieRise.Service.csproj|d:\\api\\rookierise\\rookierise.service\\campanyservices\\dtos\\registercompanyinputdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16EDF20D-CC41-4227-A975-0D6D8D6E51DA}|RookieRise.Service\\RookieRise.Service.csproj|solutionrelative:rookierise.service\\campanyservices\\dtos\\registercompanyinputdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16EDF20D-CC41-4227-A975-0D6D8D6E51DA}|RookieRise.Service\\RookieRise.Service.csproj|d:\\api\\rookierise\\rookierise.service\\campanyservices\\dtos\\setpasswordinputdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16EDF20D-CC41-4227-A975-0D6D8D6E51DA}|RookieRise.Service\\RookieRise.Service.csproj|solutionrelative:rookierise.service\\campanyservices\\dtos\\setpasswordinputdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97373E6A-54A8-4F11-8E0A-A45B6CE2711E}|RookieRise.Repository\\RookieRise.Repository.csproj|d:\\api\\rookierise\\rookierise.repository\\campanyrepository\\dtos\\logininputdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97373E6A-54A8-4F11-8E0A-A45B6CE2711E}|RookieRise.Repository\\RookieRise.Repository.csproj|solutionrelative:rookierise.repository\\campanyrepository\\dtos\\logininputdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37BA9398-5103-4045-BC7E-A090EEDA86B6}|RookieRise.Data\\RookieRise.Data.csproj|d:\\api\\rookierise\\rookierise.data\\migrations\\20250815132146_changenames.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37BA9398-5103-4045-BC7E-A090EEDA86B6}|RookieRise.Data\\RookieRise.Data.csproj|solutionrelative:rookierise.data\\migrations\\20250815132146_changenames.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AdminRepository.cs",
+              "DocumentMoniker": "D:\\api\\RookieRise\\RookieRise.Repository\\AdminRepository\\AdminRepository.cs",
+              "RelativeDocumentMoniker": "RookieRise.Repository\\AdminRepository\\AdminRepository.cs",
+              "ToolTip": "D:\\api\\RookieRise\\RookieRise.Repository\\AdminRepository\\AdminRepository.cs",
+              "RelativeToolTip": "RookieRise.Repository\\AdminRepository\\AdminRepository.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAA/wDcAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T15:41:02.387Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CampanyRepository.cs",
+              "DocumentMoniker": "D:\\api\\RookieRise\\RookieRise.Repository\\CampanyRepository\\CampanyRepository.cs",
+              "RelativeDocumentMoniker": "RookieRise.Repository\\CampanyRepository\\CampanyRepository.cs",
+              "ToolTip": "D:\\api\\RookieRise\\RookieRise.Repository\\CampanyRepository\\CampanyRepository.cs",
+              "RelativeToolTip": "RookieRise.Repository\\CampanyRepository\\CampanyRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T12:46:05.712Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IAdminRepository.cs",
+              "DocumentMoniker": "D:\\api\\RookieRise\\RookieRise.Repository\\AdminRepository\\IAdminRepository.cs",
+              "RelativeDocumentMoniker": "RookieRise.Repository\\AdminRepository\\IAdminRepository.cs",
+              "ToolTip": "D:\\api\\RookieRise\\RookieRise.Repository\\AdminRepository\\IAdminRepository.cs",
+              "RelativeToolTip": "RookieRise.Repository\\AdminRepository\\IAdminRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAkAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T15:39:46.561Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RookieRise.Repository.csproj",
+              "DocumentMoniker": "D:\\api\\RookieRise\\RookieRise.Repository\\RookieRise.Repository.csproj",
+              "RelativeDocumentMoniker": "RookieRise.Repository\\RookieRise.Repository.csproj",
+              "ToolTip": "D:\\api\\RookieRise\\RookieRise.Repository\\RookieRise.Repository.csproj",
+              "RelativeToolTip": "RookieRise.Repository\\RookieRise.Repository.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-10T15:39:16.953Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\api\\RookieRise\\RookieRise.API\\appsettings.json",
+              "RelativeDocumentMoniker": "RookieRise.API\\appsettings.json",
+              "ToolTip": "D:\\api\\RookieRise\\RookieRise.API\\appsettings.json",
+              "RelativeToolTip": "RookieRise.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-31T14:27:12.711Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\api\\RookieRise\\RookieRise.API\\Program.cs",
+              "RelativeDocumentMoniker": "RookieRise.API\\Program.cs",
+              "ToolTip": "D:\\api\\RookieRise\\RookieRise.API\\Program.cs*",
+              "RelativeToolTip": "RookieRise.API\\Program.cs*",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAkwC0AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T13:19:46.651Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AdminService.cs",
+              "DocumentMoniker": "D:\\api\\RookieRise\\RookieRise.Service\\AdminService\\AdminService.cs",
+              "RelativeDocumentMoniker": "RookieRise.Service\\AdminService\\AdminService.cs",
+              "ToolTip": "D:\\api\\RookieRise\\RookieRise.Service\\AdminService\\AdminService.cs",
+              "RelativeToolTip": "RookieRise.Service\\AdminService\\AdminService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T16:28:55.247Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RookieRiseDbContext.cs",
+              "DocumentMoniker": "D:\\api\\RookieRise\\RookieRise.Data\\Context\\RookieRiseDbContext.cs",
+              "RelativeDocumentMoniker": "RookieRise.Data\\Context\\RookieRiseDbContext.cs",
+              "ToolTip": "D:\\api\\RookieRise\\RookieRise.Data\\Context\\RookieRiseDbContext.cs",
+              "RelativeToolTip": "RookieRise.Data\\Context\\RookieRiseDbContext.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAD4vwgAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T15:44:05.999Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IAdminService.cs",
+              "DocumentMoniker": "D:\\api\\RookieRise\\RookieRise.Service\\AdminService\\IAdminService.cs",
+              "RelativeDocumentMoniker": "RookieRise.Service\\AdminService\\IAdminService.cs",
+              "ToolTip": "D:\\api\\RookieRise\\RookieRise.Service\\AdminService\\IAdminService.cs",
+              "RelativeToolTip": "RookieRise.Service\\AdminService\\IAdminService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T16:28:33.616Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Admin.cs",
+              "DocumentMoniker": "D:\\api\\RookieRise\\RookieRise.Data\\Entities\\Admin.cs",
+              "RelativeDocumentMoniker": "RookieRise.Data\\Entities\\Admin.cs",
+              "ToolTip": "D:\\api\\RookieRise\\RookieRise.Data\\Entities\\Admin.cs",
+              "RelativeToolTip": "RookieRise.Data\\Entities\\Admin.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T15:34:47.084Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CampanyService.cs",
+              "DocumentMoniker": "D:\\api\\RookieRise\\RookieRise.Service\\CampanyServices\\CampanyService.cs",
+              "RelativeDocumentMoniker": "RookieRise.Service\\CampanyServices\\CampanyService.cs",
+              "ToolTip": "D:\\api\\RookieRise\\RookieRise.Service\\CampanyServices\\CampanyService.cs",
+              "RelativeToolTip": "RookieRise.Service\\CampanyServices\\CampanyService.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAswGgAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T12:36:52.818Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CampanyController.cs",
+              "DocumentMoniker": "D:\\api\\RookieRise\\RookieRise.API\\Controllers\\CampanyController.cs",
+              "RelativeDocumentMoniker": "RookieRise.API\\Controllers\\CampanyController.cs",
+              "ToolTip": "D:\\api\\RookieRise\\RookieRise.API\\Controllers\\CampanyController.cs",
+              "RelativeToolTip": "RookieRise.API\\Controllers\\CampanyController.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAA3wCgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T13:12:18.392Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "OTPRepository..cs",
+              "DocumentMoniker": "D:\\api\\RookieRise\\RookieRise.Repository\\OTPRepository\\OTPRepository..cs",
+              "RelativeDocumentMoniker": "RookieRise.Repository\\OTPRepository\\OTPRepository..cs",
+              "ToolTip": "D:\\api\\RookieRise\\RookieRise.Repository\\OTPRepository\\OTPRepository..cs",
+              "RelativeToolTip": "RookieRise.Repository\\OTPRepository\\OTPRepository..cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAYwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T17:04:57.79Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "RegisterCompanyInputDto.cs",
+              "DocumentMoniker": "D:\\api\\RookieRise\\RookieRise.Service\\CampanyServices\\DTOs\\RegisterCompanyInputDto.cs",
+              "RelativeDocumentMoniker": "RookieRise.Service\\CampanyServices\\DTOs\\RegisterCompanyInputDto.cs",
+              "ToolTip": "D:\\api\\RookieRise\\RookieRise.Service\\CampanyServices\\DTOs\\RegisterCompanyInputDto.cs",
+              "RelativeToolTip": "RookieRise.Service\\CampanyServices\\DTOs\\RegisterCompanyInputDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T12:27:35.123Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "GeneralResponse.cs",
+              "DocumentMoniker": "D:\\api\\RookieRise\\RookieRise.Service\\Response\\GeneralResponse.cs",
+              "RelativeDocumentMoniker": "RookieRise.Service\\Response\\GeneralResponse.cs",
+              "ToolTip": "D:\\api\\RookieRise\\RookieRise.Service\\Response\\GeneralResponse.cs",
+              "RelativeToolTip": "RookieRise.Service\\Response\\GeneralResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T13:28:39.772Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Campany.cs",
+              "DocumentMoniker": "D:\\api\\RookieRise\\RookieRise.Data\\Entities\\Campany.cs",
+              "RelativeDocumentMoniker": "RookieRise.Data\\Entities\\Campany.cs",
+              "ToolTip": "D:\\api\\RookieRise\\RookieRise.Data\\Entities\\Campany.cs",
+              "RelativeToolTip": "RookieRise.Data\\Entities\\Campany.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T12:34:16.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ICampanyRepository.cs",
+              "DocumentMoniker": "D:\\api\\RookieRise\\RookieRise.Repository\\CampanyRepository\\ICampanyRepository.cs",
+              "RelativeDocumentMoniker": "RookieRise.Repository\\CampanyRepository\\ICampanyRepository.cs",
+              "ToolTip": "D:\\api\\RookieRise\\RookieRise.Repository\\CampanyRepository\\ICampanyRepository.cs",
+              "RelativeToolTip": "RookieRise.Repository\\CampanyRepository\\ICampanyRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T12:43:01.57Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "RookieRise.Service.csproj",
+              "DocumentMoniker": "D:\\api\\RookieRise\\RookieRise.Service\\RookieRise.Service.csproj",
+              "RelativeDocumentMoniker": "RookieRise.Service\\RookieRise.Service.csproj",
+              "ToolTip": "D:\\api\\RookieRise\\RookieRise.Service\\RookieRise.Service.csproj",
+              "RelativeToolTip": "RookieRise.Service\\RookieRise.Service.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-15T13:24:13.126Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ICampanyService.cs",
+              "DocumentMoniker": "D:\\api\\RookieRise\\RookieRise.Service\\CampanyServices\\ICampanyService.cs",
+              "RelativeDocumentMoniker": "RookieRise.Service\\CampanyServices\\ICampanyService.cs",
+              "ToolTip": "D:\\api\\RookieRise\\RookieRise.Service\\CampanyServices\\ICampanyService.cs",
+              "RelativeToolTip": "RookieRise.Service\\CampanyServices\\ICampanyService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAArwBIAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T12:26:36.128Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "20250815132146_ChangeNames.cs",
+              "DocumentMoniker": "D:\\api\\RookieRise\\RookieRise.Data\\Migrations\\20250815132146_ChangeNames.cs",
+              "RelativeDocumentMoniker": "RookieRise.Data\\Migrations\\20250815132146_ChangeNames.cs",
+              "ToolTip": "D:\\api\\RookieRise\\RookieRise.Data\\Migrations\\20250815132146_ChangeNames.cs",
+              "RelativeToolTip": "RookieRise.Data\\Migrations\\20250815132146_ChangeNames.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T13:21:46.547Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "SetPasswordInputDto.cs",
+              "DocumentMoniker": "D:\\api\\RookieRise\\RookieRise.Service\\CampanyServices\\DTOs\\SetPasswordInputDto.cs",
+              "RelativeDocumentMoniker": "RookieRise.Service\\CampanyServices\\DTOs\\SetPasswordInputDto.cs",
+              "ToolTip": "D:\\api\\RookieRise\\RookieRise.Service\\CampanyServices\\DTOs\\SetPasswordInputDto.cs",
+              "RelativeToolTip": "RookieRise.Service\\CampanyServices\\DTOs\\SetPasswordInputDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T12:30:59.018Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "LoginInputDto.cs",
+              "DocumentMoniker": "D:\\api\\RookieRise\\RookieRise.Repository\\CampanyRepository\\DTOs\\LoginInputDto.cs",
+              "RelativeDocumentMoniker": "RookieRise.Repository\\CampanyRepository\\DTOs\\LoginInputDto.cs",
+              "ToolTip": "D:\\api\\RookieRise\\RookieRise.Repository\\CampanyRepository\\DTOs\\LoginInputDto.cs",
+              "RelativeToolTip": "RookieRise.Repository\\CampanyRepository\\DTOs\\LoginInputDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T12:44:32.362Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
